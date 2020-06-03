@@ -86,3 +86,4 @@ chkconfig --level 2345 tomcat on
 
 ![image-20200603231001810](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20200603231001810.png)
 
+## tomcat使用配置
