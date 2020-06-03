@@ -35,7 +35,7 @@ startup.sh其实是调用了tomcat的catalina.sh ，然后传递start命令，�
 
 tomcat是java进程，java进程的话，譬如-Xmx设置最大堆内存。这些东西，可以在启动容器前，通过导入环境变量JAVA_OPTS（或者CATALINA_OPTS都可以）然后来设置。譬如如下：
 
-![image-20200602235228066](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20200602235228066.png)
+![tomcat_ps.png](./pics/tomcat/install/tomcat_ps.png)
 
 设置JAVA_OPTS后，启动tomcat：
 
